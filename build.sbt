@@ -14,7 +14,7 @@ lazy val root = project
     // 2026-10-02; keep it in every module of a multi-module build.
     exportJars := false,
     scalacOptions ++= CompilerFlags.base,
-    libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test,
+    libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test,
     testFrameworks += new TestFramework("munit.Framework"),
     Compile / mainClass := Some("aoc.Runner"),
     run / fork := true,
